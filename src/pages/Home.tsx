@@ -253,6 +253,18 @@ export default function DemoOne() {
 							defaultLayout="list"
 							cards={[
 								{
+									id: "automation-ai-guide",
+									title: "Automation AI Guide",
+									dateAdded: "Dec 2026",
+									description: (
+										<div className="flex flex-col gap-1 text-xs">
+											<div><span className="font-semibold">Job:</span> Interactive guide for connecting Gemini to Gmail, Calendar &amp; Drive</div>
+											<a href="https://automation-ai-guide.cloud.run" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline z-50 relative pointer-events-auto">https://automation-ai-guide.cloud.run</a>
+										</div>
+									),
+									icon: <CpuIcon className="w-full h-full text-slate-700" size={40} />,
+								},
+								{
 									id: "cinematic-posters",
 									title: "Cinematic Posters",
 									dateAdded: "Feb 2025",
