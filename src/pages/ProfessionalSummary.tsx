@@ -12,7 +12,7 @@ const specializations = [
 
 export default function ProfessionalSummary() {
 	return (
-		<div className="min-h-screen bg-zinc-50 dark:bg-slate-900 flex flex-col items-center justify-center p-6 md:p-12 relative overflow-hidden">
+		<div className="min-h-screen bg-zinc-50 dark:bg-slate-900 flex flex-col items-center justify-center p-4 md:p-12 relative overflow-hidden">
 			{/* Background Ambience */}
 			<div className="absolute inset-0 z-0">
 				<div className="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] bg-blue-800/20 rounded-full blur-[120px]" />
@@ -33,7 +33,7 @@ export default function ProfessionalSummary() {
 				className="max-w-3xl w-full relative z-10"
 			>
 				{/* Header with back link */}
-				<div className="flex justify-center mb-8">
+				<div className="flex justify-center mb-5 md:mb-8">
 					<Link
 						to="/"
 						className="bg-white border border-gray-200 shadow-sm px-4 py-1.5 rounded-full flex items-center gap-2 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors"
@@ -42,7 +42,7 @@ export default function ProfessionalSummary() {
 					</Link>
 				</div>
 
-				<div className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-xl border border-white/50 dark:border-gray-700/50 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-[2rem] p-8 md:p-12 space-y-6">
+				<div className="bg-white/70 dark:bg-gray-800/70 backdrop-blur-xl border border-white/50 dark:border-gray-700/50 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-2xl md:rounded-[2rem] p-5 md:p-12 space-y-4 md:space-y-6">
 					<h1 className="text-2xl md:text-3xl font-semibold text-gray-800 dark:text-gray-100">
 						Professional Summary – Senior IT Consultant
 					</h1>
@@ -76,14 +76,14 @@ export default function ProfessionalSummary() {
 					</p>
 				</div>
 
-				<p className="text-center mt-8">
+				<p className="text-center mt-5 md:mt-8">
 					<Link to="/" className="text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 text-sm font-mono transition-colors">
 						← Back to home
 					</Link>
 				</p>
 
 				{/* Legal links — plain anchors: these are static files, not SPA routes */}
-				<nav className="mt-10 flex flex-wrap justify-center items-center gap-x-3 gap-y-2 text-xs font-mono tracking-widest uppercase">
+				<nav className="mt-6 md:mt-10 flex flex-wrap justify-center items-center gap-x-3 gap-y-2 text-xs font-mono tracking-widest uppercase">
 					<a href="/privacy" className="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors">
 						Privacy Policy
 					</a>
